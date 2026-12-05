@@ -1,10 +1,10 @@
 {
-  "latest_date": "2026-12-04",
+  "latest_date": "2026-12-05",
   "latest": {
     "bucket_indexes_csv": "latest/bucket_indexes.csv",
     "metadata_json": "latest/metadata.json",
     "runtime_config_json": "latest/runtime_config.json"
   },
   "history_prefix": "history/",
-  "updated_at": "2026-12-04T11:11:39.346168+00:00"
+  "updated_at": "2026-12-05T03:46:06.963402+00:00"
 }
