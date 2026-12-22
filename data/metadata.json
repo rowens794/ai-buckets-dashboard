@@ -1,8 +1,8 @@
 {
   "source": "Yahoo Finance via yfinance",
   "price_field": "Adj Close (dividend/split adjusted)",
-  "start_date": "2024-12-19",
-  "end_date": "2026-12-18",
+  "start_date": "2024-12-23",
+  "end_date": "2026-12-21",
   "valid_tickers": 134,
   "full_period_tickers": 127,
   "partial_history_tickers": [
