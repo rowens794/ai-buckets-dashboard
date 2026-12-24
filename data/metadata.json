@@ -1,10 +1,10 @@
 {
   "source": "Yahoo Finance via yfinance",
   "price_field": "Adj Close (dividend/split adjusted)",
-  "start_date": "2024-12-23",
-  "end_date": "2026-12-21",
-  "valid_tickers": 133,
-  "full_period_tickers": 126,
+  "start_date": "2024-12-24",
+  "end_date": "2026-12-23",
+  "valid_tickers": 134,
+  "full_period_tickers": 127,
   "partial_history_tickers": [
     "CRWV",
     "DV",
@@ -15,7 +15,6 @@
     "WBD"
   ],
   "missing_tickers": [
-    "AFYA",
     "ATGE",
     "CFLT",
     "GCI",
@@ -465,13 +464,13 @@
         "STRA",
         "LINC",
         "LAUR",
-        "PRDO"
+        "PRDO",
+        "AFYA"
       ],
       "partial_history": [],
       "missing": [
         "UDMY",
-        "ATGE",
-        "AFYA"
+        "ATGE"
       ]
     },
     {
