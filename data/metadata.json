@@ -3,8 +3,8 @@
   "price_field": "Adj Close (dividend/split adjusted)",
   "start_date": "2025-01-02",
   "end_date": "2026-12-31",
-  "valid_tickers": 134,
-  "full_period_tickers": 127,
+  "valid_tickers": 133,
+  "full_period_tickers": 126,
   "partial_history_tickers": [
     "CRWV",
     "DV",
@@ -21,6 +21,7 @@
     "IAC",
     "JNPR",
     "PSTG",
+    "TER",
     "TGNA",
     "UDMY",
     "WNS"
@@ -269,7 +270,6 @@
         "ISRG",
         "MBLY",
         "SYM",
-        "TER",
         "CGNX",
         "OUST",
         "SERV"
@@ -277,7 +277,9 @@
       "partial_history": [
         "LAZR"
       ],
-      "missing": []
+      "missing": [
+        "TER"
+      ]
     },
     {
       "group_id": "V2G09",
